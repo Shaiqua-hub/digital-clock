@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="app-header">
+            <h1>Digital Clock</h1>
+            <p>This is made with modern JS.</p>
+        </header>
+         <main class="grid">
+            <section class="card">
+                    <h2>Current Time:</h2>
+                    <div class="clock-display">
+                    <div class="clock-time">
+                        <span id="clock-time">00:00:00</span>
+                    </div>
+                    </div>
+            </section>
+            <section class="card">
+               <h2>Alarm</h2>
+               <div class="field-row">
+               <label for="alarm-time">Alarm time: </label>
+                <input type="time" id="alarm-time" />
+                </div>
+                <div class="btn-row">
+                <button id="set-alarm" class="btn">Set Alarm</button>
+                <button id="clear-alarm" class="btn btn-secondary">Clear</button>
+                </div>
+                <p class="status" id="alarm-status">No alarm set</p>
+            </section>
+            <section class="card">
+                <h2>Timer</h2>
+                <div class="field-row">
+                    <label for="countdown-minutes">Minutes</label>
+                    <input type="number" id="countdown-minutes" min="1" value="1">
+                </div>
+                <div class="big-display" id="countdown-display">00:00</div>
+                <div class="btn-row">
+                    <button id="countdown-start" class="btn">Start</button>
+                    <button id="countdown-pause" class="btn btn-secondary">Pause</button>
+                    <button id="countdown-reset" class="btn btn-secondary">Reset</button>
+                </div>
+                <p class="status" id="countdown-status">Set mins and press start</p>
+            </section>
+         </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

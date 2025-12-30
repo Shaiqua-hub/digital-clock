@@ -1,0 +1,165 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+/* APP CONTAINER */
+.app {
+    width: 90%;
+    max-width: 1100px;
+    padding: 2rem;
+}
+
+/* HEADER */
+.app-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.app-header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+
+.app-header p {
+    margin-top: 0.5rem;
+    opacity: 0.85;
+}
+
+/* GRID LAYOUT */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+/* CARD */
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 16px;
+    padding: 1.8rem;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+}
+
+.card h2 {
+    margin-bottom: 1.2rem;
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+/* CLOCK DISPLAY */
+.clock-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1.2rem;
+}
+
+.clock-time {
+    font-size: 2.6rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+/* FIELD ROW */
+.field-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.field-row label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.field-row input {
+    padding: 0.6rem;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+/* BIG TIMER DISPLAY */
+.big-display {
+    font-size: 2.2rem;
+    text-align: center;
+    margin: 1.2rem 0;
+    padding: 0.8rem;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.25);
+}
+
+/* BUTTON ROW */
+.btn-row {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 0.8rem;
+}
+
+/* BUTTONS */
+.btn {
+    flex: 1;
+    padding: 0.6rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.btn-secondary {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+}
+
+/* STATUS TEXT */
+.status {
+    margin-top: 0.8rem;
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .clock-time {
+        font-size: 2rem;
+    }
+
+    .big-display {
+        font-size: 1.8rem;
+    }
+}
